@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Jost', sans-serif;
+    background-color: #fcf8f3;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiMwMDAwMDAiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTAgNDBoNEw0IDM2IDAgMzZ6TTQwIDBoLTRsMCA0IDQgMCIgLz48L2c+PC9nPjwvc3ZnPg==');
+}
+
+.menu-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 50px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    line-height: 1.6;
+}
+
+header h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4.5rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6a4c3e;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.menu-section {
+    position: relative;
+    padding: 25px 0;
+    border-top: 1px solid #eee;
+    margin-top: 25px;
+}
+
+.menu-section:first-of-type {
+    border-top: none;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #4a4a4a;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: #8c766b;
+}
+
+.menu-item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.15rem;
+    padding: 8px 15px;
+    border-bottom: 1px dashed #e0e0e0;
+    background-color: #fdfdfd;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+    background-color: #f5f5f5;
+}
+
+.menu-item span:first-child {
+    font-weight: 500;
+    color: #444;
+}
+
+.menu-item span:last-child {
+    font-weight: 600;
+    color: #6a4c3e;
+}
+
+
+.add-on {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #777;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.item-illustration {
+    position: absolute;
+    z-index: 1;
+    opacity: 0.85;
+    filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.1));
+}
+
+/* Specific image positioning and styling */
+.sandwich-illustration {
+    top: 5px;
+    right: 15px;
+    width: 140px;
+}
+
+.burger-illustration {
+    top: 25px;
+    left: -15px;
+    width: 130px;
+}
+
+.maggi-illustration {
+    top: 15px;
+    right: 15px;
+    width: 135px;
+}
+
+.fries-illustration {
+    top: 20px;
+    right: 15px;
+    width: 140px;
+}
+
+.mojito1-illustration {
+    top: 10px;
+    left: 0px;
+    width: 110px;
+}
+
+.mojito2-illustration {
+    top: 100px;
+    right: 0px;
+    width: 110px;
+}
+
+.coffee-filter-illustration {
+    top: 0px;
+    left: 0px;
+    width: 110px;
+}
+
+/* New image classes for new sections */
+.exotic-coffee-illustration {
+    top: 15px;
+    right: 10px;
+    width: 160px; /* Adjust size as needed */
+}
+
+.soda-illustration {
+    top: 5px;
+    left: 10px;
+    width: 130px; /* Adjust size as needed */
+}
+
+.cold-coffee-illustration {
+    top: 20px;
+    right: 15px;
+    width: 140px; /* Adjust size as needed */
+}
+
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    color: #888;
+    letter-spacing: 0.5px;
+}
+
+/* Media Queries for better responsiveness */
+@media (max-width: 600px) {
+    .menu-container {
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    header h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+    }
+
+    .menu-item {
+        font-size: 1rem;
+        padding: 6px 10px;
+    }
+
+    .item-illustration {
+        display: none;
+    }
+
+    footer {
+        margin-top: 30px;
+        padding-top: 15px;
+    }
+}
